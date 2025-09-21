@@ -1,0 +1,209 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+  width: 100%;
+  max-width: 1980px;
+  margin: auto;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 200px;
+}
+.navlogo{
+    width: 300px;
+    height: 80px;
+}
+.navlinks{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;    
+}
+.navlinks> a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+    font-weight: 400;
+    transition: color 0.3s, text-decoration 0.3s;
+}
+.navlinks> a:hover{
+    text-decoration: underline;
+    color: #1877f2; 
+    padding-bottom: 3px;
+}
+#menu{
+    display: none;
+}
+.menudropdown{
+    display: none;
+}
+@media screen and (max-width: 768px){
+    .navbar{
+        padding: 15px 50px;
+    }
+    .navlinks> a{
+        display: none;
+    }
+    #menu{
+        display: initial; 
+        font-size: 30px;
+    }
+    .menudropdown> a{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+        font-size: 25px;
+        font-weight: 400;
+        padding: 10px 20px;
+        border-bottom: 1px solid #ccc;
+        border-top: 1px solid #ccc;
+    }
+    i{
+        /* display: none; */
+    }
+    .active{
+        display: initial;
+    }
+   
+}
+.facebooklogin{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 50px;
+    padding: 16px;
+}
+.facelogo{
+    height: 60px;
+    width: 270px;
+}
+.logincardtop{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 45px;
+    border: gray solid .5;
+    box-shadow: #989ca0 0px 0px 10px 0px;
+    width: 550px;
+    height: 100px;
+}
+.logincardtop> p{
+    font-size: 20px;
+}
+.logincardbottom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    border: gray solid .5;
+    box-shadow: #989ca0 0px 0px 10px 0px;
+    height: 750px;
+    width: 550px;
+}
+.names{
+    display: flex;
+    flex-direction: row;
+}
+.firstname{
+    margin-right: 15px;
+}
+.firstname, .lastname{
+    padding: 10px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 20px;;
+}
+.dobdropdowns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.dp{
+    margin-right: 400px;
+}
+.dobdropdowns> select{
+    padding: 10px 51px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 18px;  
+}
+.gender{
+    display: flex;
+}
+.genp{
+    margin-right: 440px;
+}
+.gender-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 33px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 18px;
+    background: #fff;
+    box-sizing: border-box;
+    margin-right: 5px;
+    margin-left: 10px;
+}
+.gender-option input[type="radio"] {
+    width: 24px;
+    height: 24px;
+    accent-color: #1877f2;
+    margin-left: 15px;
+}
+.emailpass{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+}
+.emailpass> input {
+    padding: 10px;
+    height: 70px;
+    width: 505px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 20px;
+}
+.aherf{
+    text-decoration: none;
+}
+.aherf:hover{
+    text-decoration: underline;
+}
+.para2a{
+    text-decoration: none;
+}
+.para2a:hover{
+    text-decoration: underline;
+}
+.para1, .para2{
+    width: 500px;
+}
+.signup{
+    padding: 15px 60px;
+    font-size: 20px;
+    border-radius: 8px;
+    color: #fff;
+    border: transparent;
+    background-color: rgb(9, 163, 9);
+}
+.already{
+    font-size: 25px;
+    text-decoration: none;
+    color: #1b73e7;
+}
