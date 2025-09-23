@@ -36,14 +36,15 @@
             <p>It's quick and easy.</p>
         </div>
         <div class="logincardbottom">
+            <form  id="form">
             <div class="names">
-            <input type="text" placeholder="First name" class="firstname">
-            <input type="text" placeholder="Last name" class="lastname">
+            <input type="text" placeholder="First name" id="firstname">
+            <input type="text" placeholder="Last name" id="lastname">
             </div>
             <div class="dp"><p>Date of birth &#63</p>
             </div>
-            <div class="dobdropdowns">
-            <select name="dobday">
+            <div id="dobdropdowns">
+            <select id="dobday">
             <option>1</option>
             <option>2</option>
             <option>3</option>
@@ -76,7 +77,7 @@
             <option>30</option>
             <option>31</option>
             </select>
-            <select name="dobmonth">
+            <select id="dobmonth">
             <option>Jan</option>
             <option>Feb</option>
             <option>Mar</option>
@@ -90,7 +91,7 @@
             <option>Nov</option>
             <option>Dec</option>
             </select>
-            <select name="dobyear">
+            <select id="dobyear">
             <option>2025</option>
             <option>2024</option>
             <option>2023</option>
@@ -122,7 +123,7 @@
             <div class="genp">
             <p>Gender &#63</p>
             </div>
-            <div class="gender">
+            <div id="gender">
             <label class="gender-option">
             Female
             <input type="radio" name="gender" value="female">
@@ -137,8 +138,8 @@
             </label>       
 </div>
         <div class="emailpass">
-            <input type="email" placeholder="Mobile number or email" class="email">
-            <input type="password" placeholder="New password" class="pass">
+            <input type="email" placeholder="Mobile number or email" id="email">
+            <input type="password" placeholder="New password" id="pass">
         </div>
         <div class="para1">
             <p>People who use our service may have uploaded your contact information to Facebook. 
@@ -149,8 +150,9 @@
             <p>By clicking Sign Up, you agree to our <a href="#" class="para2a">Terms</a>, <a href="#" class="para2a">Privacy Policy</a> and <a href="#" class="para2a">Cookies Policy.</a> You may receive SMS notifications from us and can opt out at any time.</p>
         </div>
         <div class="sign">
-            <button class="signup">Sign Up</button>
+            <input type="submit" id="signup" value="Sign Up">
         </div>
+        </form>
         <a href="#" class="already">
             Already have an account?
         </a>
